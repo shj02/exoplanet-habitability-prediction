@@ -3,7 +3,7 @@
 
 > 데이터분석 기말 프로젝트 · 인하공업전문대학교 컴퓨터정보공학과 · 손혜지 · 2026.12
 
-![표지](images/slide01_cover.png)
+<img width="2200" height="1238" alt="slide01_cover" src="https://github.com/user-attachments/assets/0490ea66-176b-484e-8139-4bbac7c07eff" />
 
 행성 크기, 공전주기, 받는 빛의 양 같은 **관측 데이터만으로 지구와 닮은 정도(ESI)를 예측**하고, 거주 가능성이 높은 행성부터 관측할 수 있도록 **우선순위를 제시**하는 프로젝트입니다.
 
@@ -16,7 +16,7 @@
 
 ## 1. 분석 배경 및 목표
 
-![문제와 목표](images/slide04_problem_goal.png)
+<img width="2200" height="1238" alt="slide04_problem_goal" src="https://github.com/user-attachments/assets/89e585d0-cb1c-4ca5-bd29-e575c5580232" />
 
 - **문제**: 확인된 외계행성은 6,000개를 넘었지만, 거주 가능성을 확인할 정밀 관측(JWST 분광 관측 등)은 시간과 비용이 한정적
 - **목표**
@@ -49,12 +49,12 @@
 
 ### 3.2 탐색적 데이터 분석 (EDA)
 
-![기술통계량](images/slide10_eda_stats.png)
+<img width="2200" height="1238" alt="slide10_eda_stats" src="https://github.com/user-attachments/assets/d5ef95ea-9fcc-4422-b029-8f5b0cb8b58e" />
 
 - ESI는 대부분 0.2~0.3에 몰려 있고, 0.8 이상은 15개(0.4%)뿐
 - 발견된 행성 대부분은 지구보다 크고, 공전주기가 짧아(중앙값 11.5일) 별에 가깝고, 뜨거움
 
-![상관계수](images/slide11_correlation.png)
+<img width="2200" height="1238" alt="slide11_correlation" src="https://github.com/user-attachments/assets/386f5a90-7007-4823-b7fa-22d0e1fcdab4" />
 
 - 행성이 클수록, 빛을 많이 받을수록, 뜨거울수록 ESI가 낮아짐 → **"작고 적당히 따뜻한 행성"이 지구와 닮음**
 - **다중공선성**: 빛의 양 ↔ 행성 온도 0.95, 공전주기 ↔ 빛의 양 -0.80
@@ -73,7 +73,7 @@
 
 ## 4. 분석 결과
 
-![모델 성능 비교](images/slide13_model_results.png)
+<img width="2200" height="1238" alt="slide13_model_results" src="https://github.com/user-attachments/assets/e61ecf5e-7efd-4a8f-be67-ecea000b4558" />
 
 | 모델 | R² | RMSE | 재현율 (보수적 / 낙관적) |
 | --- | --- | --- | --- |
@@ -83,7 +83,7 @@
 
 ### 주요 영향 요인 (Feature Importance)
 
-![변수 중요도](images/feature_importance.png)
+<img width="1200" height="675" alt="feature_importance" src="https://github.com/user-attachments/assets/85395315-38ac-4dde-90f4-93bffd5faefe" />
 
 1. **행성 반지름** 0.40
 2. **빛의 양** 0.27
@@ -93,7 +93,7 @@
 
 ## 5. 결론
 
-![결과 해석](images/slide14_conclusion.png)
+<img width="2200" height="1238" alt="slide14_conclusion" src="https://github.com/user-attachments/assets/f403b0c4-7469-457b-b27e-209871e2c12c" />
 
 - **랜덤포레스트가 우세한 이유**: ESI는 지구 값에서 가장 높고 멀어질수록 급감하는 곡선 관계 → 직선(선형회귀)보다 구간을 나눠 판단하는 랜덤포레스트가 적합, 다중공선성에도 강함
 - **활용 방안**: 새로 발견된 행성의 ESI를 예측해 점수가 높은 순으로 정밀 관측 배정
